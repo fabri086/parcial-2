@@ -42,6 +42,6 @@ app.post('/registrar', async (req,res)=>{
 
 
 
-app.use('/login',express.static('./fronts/front-login'))
+app.use('/login',express.static('./fronts/index.html'))
 
 app.listen(PUERTO)
